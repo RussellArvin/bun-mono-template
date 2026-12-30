@@ -11,8 +11,8 @@
     "start": "bun src/index.ts"
   },
   "dependencies": {
-    "@hono/bun": "^1.0.1",
-    "@hono/zod-validator": "^0.9.1",
+    "@hono/bun": "^1.0.3",
+    "@hono/zod-validator": "^0.9.3",
     "@repo/database": "workspace:*",
     "@repo/shared": "workspace:*",
     "hono": "^4.13.20",
